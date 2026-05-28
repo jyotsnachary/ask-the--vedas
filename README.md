@@ -62,3 +62,32 @@ streamlit run app.py
 ---
 
 ## 📁 Project Structure
+ask-the-vedas/
+├── data/
+│   └── rigveda.txt       # Knowledge base
+├── app.py                # Streamlit UI
+├── ingest.py             # Document loading and chunking
+├── vectorstore.py        # FAISS vector store
+├── retrieval.py          # Question answering logic
+└── README.md
+
+# 💡 How It Works
+User Question
+↓
+Convert to vector (embedding)
+↓
+Search FAISS index for similar chunks
+↓
+Feed relevant chunks + question to AI model
+↓
+Generate answer
+
+---
+
+## 🙏 Acknowledgements
+
+Built as a final year BCA project to preserve and make accessible the ancient wisdom of India through modern AI technology.
+
+---
+
+*"Let noble thoughts come to us from all sides"* — Rigveda
